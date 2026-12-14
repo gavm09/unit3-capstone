@@ -15,4 +15,6 @@ public class Sport {
    pointsToWin = 10;
    coach = null;
    }
+   
+   
 }
