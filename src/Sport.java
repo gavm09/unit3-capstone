@@ -13,7 +13,7 @@ public class Sport {
    hasContact = true;
    numPlayers = 11;
    pointsToWin = 10;
-   officialRulebook.Rules = "rules of soccer";
+   officialRulebook = new Rulebook("you must try to score a goal to win");
    }
    
    public Sport (String name, boolean hasContact, int numPlayers, double pointsToWin, Rulebook officialRulebook){
@@ -68,7 +68,7 @@ public class Sport {
    return officialRulebook;
    }
    
-   public void setOfficialRulebook(Rulebook officialRulebook) {
-   this.officialRulebook = officialRulebook;
+   public void setOfficialRulebook(Rulebook initialRulebook) {
+   officialRulebook = initialRulebook;
    }
 }
