@@ -9,5 +9,7 @@ public class Rulebook {
       public String getrules() {
       return Rules;
       }
-      
+      public String toString() {
+      return "The rules of the rulebook are: " + Rules;
+      }
 }
