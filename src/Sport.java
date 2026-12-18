@@ -6,6 +6,7 @@ public class Sport {
    private int numPlayers;
    private double pointsToWin;
    private Rulebook officialRulebook;
+   private static int objectCounter;
    
    //no argument constructor
    public Sport() {
@@ -14,6 +15,7 @@ public class Sport {
    numPlayers = 11;
    pointsToWin = 10;
    officialRulebook = new Rulebook("you must try to score a goal to win");
+   objectCounter++;
    }
    
    public Sport (String name, boolean hasContact, int numPlayers, double pointsToWin, Rulebook officialRulebook){
@@ -22,6 +24,7 @@ public class Sport {
    this.numPlayers = numPlayers;
    this.pointsToWin = pointsToWin;
    this.officialRulebook = officialRulebook;
+   objectCounter++;
    }
    
    public Sport (String name, double pointsToWin) {
@@ -30,21 +33,22 @@ public class Sport {
    numPlayers = 2;
    this.pointsToWin = pointsToWin;
    officialRulebook = null;
+   objectCounter++;
    }
    
-   public String getname() {
+   public String getName() {
    return name;
    }
    
-   public void setname(String name) {
+   public void setName(String name) {
    this.name = name;
    }
    
-   public boolean ishasContact() {
+   public boolean isHasContact() {
    return hasContact;
    }
    
-   public void sethasContact(boolean hasContact) {
+   public void setHasContact(boolean hasContact) {
    this.hasContact = hasContact;
    }
    
@@ -52,15 +56,15 @@ public class Sport {
    return numPlayers;
    }
    
-   public void setnumPlayers(int numPlayers) {
+   public void setNumPlayers(int numPlayers) {
    this.numPlayers = numPlayers;
    }
    
-   public double pointsToWin() {
+   public double getPointsToWin() {
    return pointsToWin;
    }
    
-   public void SetPointsToWin(double pointsToWin) {
+   public void setPointsToWin(double pointsToWin) {
    this.pointsToWin = pointsToWin;
    }
    
@@ -70,5 +74,11 @@ public class Sport {
    
    public void setOfficialRulebook(Rulebook initialRulebook) {
    officialRulebook = initialRulebook;
+   }
+   public static int getObjectCounter() {
+   return objectCounter;
+   }
+   public String toString() {
+   return "Your sports name is: " + name + "\n" + "Does your sport have contact: "+ hasContact + "\n" + "the number of player and points to win are: " + numPlayers +" and " + pointsToWin + "\n" + officialRulebook.toString();
    }
 }
